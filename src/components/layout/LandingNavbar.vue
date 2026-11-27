@@ -12,7 +12,7 @@ const enlaces = [
 ];
 
 const seccionActiva = ref('inicio');
-const hrefApp = urlApp('/recibir');
+const hrefApp = urlApp('/');
 
 const ids = enlaces.map(function (enlace) {
     return enlace.id;
