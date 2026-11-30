@@ -94,7 +94,7 @@ function elegirModo(valor) {
                                 <img
                                     :src="paso.imagen"
                                     :alt="'Paso ' + (i + 1) + ': ' + paso.titulo"
-                                    class="relative z-10 mx-auto h-auto w-full object-contain sm:max-w-52 md:max-w-60 lg:max-w-64"
+                                    class="relative z-10 mx-auto aspect-[664/1402] h-auto w-full object-fill sm:max-w-52 md:max-w-60 lg:max-w-64"
                                     width="664"
                                     height="1402"
                                     decoding="async"
