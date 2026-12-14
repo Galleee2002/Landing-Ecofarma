@@ -28,7 +28,7 @@
     --color-success: #43b75d;
     --color-danger: #ff3c3c;
     --color-warning: #ffaa00;
-    --color-background: #eef4f6;
+    --color-background: #f3fafc;
     --color-foreground: #1a1a1a;
     --color-muted: #4e5762;
     --color-surface: #ffffff;
@@ -44,6 +44,16 @@
 }
 
 @layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+    }
+
     body {
         font-family: var(--font-sans);
         font-size: var(--text-base);

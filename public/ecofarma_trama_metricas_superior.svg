@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" fill="none" preserveAspectRatio="none">
+  <path
+    d="M0 0H280C240 125 140 235 0 285V0Z"
+    fill="#86cdb3"
+    fill-opacity="0.12"
+  />
+  <path
+    d="M0 0H210C180 95 100 175 0 215V0Z"
+    fill="#b4eed8"
+    fill-opacity="0.14"
+  />
+  <path
+    d="M-10 155C120 185 260 115 360 -10"
+    stroke="#b4eed8"
+    stroke-opacity="0.35"
+    stroke-width="1.5"
+    stroke-linecap="round"
+  />
+</svg>

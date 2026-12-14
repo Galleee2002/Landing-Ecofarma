@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" fill="none" preserveAspectRatio="none">
+  <path
+    d="M420 260H90C140 165 250 110 420 55V260Z"
+    fill="#86cdb3"
+    fill-opacity="0.14"
+  />
+  <path
+    d="M420 260H170C220 190 300 145 420 110V260Z"
+    fill="#b4eed8"
+    fill-opacity="0.16"
+  />
+</svg>

@@ -39,7 +39,7 @@ function cerrarMenu() {
         :class="[sticky ? 'sticky top-0' : 'relative', claro ? 'bg-surface text-primary' : 'bg-primary text-surface']"
         @keydown.esc="cerrarMenu"
     >
-        <div class="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3 sm:px-6 lg:grid lg:grid-cols-[auto_1fr_auto] lg:gap-8">
+        <div class="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-4 sm:px-6 lg:grid lg:grid-cols-[auto_1fr_auto] lg:gap-8">
             <slot name="brand">
                 <a
                     :href="props.logoHref"
@@ -56,7 +56,7 @@ function cerrarMenu() {
                 </a>
             </slot>
 
-            <nav aria-label="Navegación principal" class="hidden items-center justify-center gap-1 lg:flex">
+            <nav aria-label="Navegación principal" class="hidden items-center justify-center gap-2 lg:flex">
                 <slot name="desktop-navigation" />
             </nav>
 

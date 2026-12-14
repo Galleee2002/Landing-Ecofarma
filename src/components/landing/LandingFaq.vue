@@ -51,43 +51,46 @@ function alternar(id) {
         <div class="mx-auto max-w-7xl px-5 py-14 sm:px-8 md:py-16 lg:py-20">
             <div class="grid gap-10 md:grid-cols-2 md:items-center md:gap-12 lg:gap-16">
                 <div class="relative max-w-lg">
-                    <h2 id="faq-titulo" class="font-heading text-3xl leading-tight text-balance sm:text-[2.5rem] sm:leading-[1.15]">
+                    <h2 id="faq-titulo" class="font-heading text-2xl leading-[1.15] font-extrabold tracking-tight text-balance sm:text-3xl md:text-[2.25rem]">
                         <span class="text-foreground">¿Tenés dudas?</span>
                         <span class="mt-1 block text-icon">Estamos para ayudarte.</span>
                     </h2>
-                    <p class="mt-5 text-pretty text-muted">
+                    <p class="mt-3 text-left text-sm leading-relaxed text-pretty text-muted sm:mt-4 sm:text-base">
                         Conocé mejor nuestra propuesta y cómo buscamos facilitar una donación responsable y segura.
                     </p>
                 </div>
 
-                <ul class="list-none">
+                <ul class="flex list-none flex-col gap-3">
                     <li
                         v-for="pregunta in preguntas"
                         :key="pregunta.id"
-                        class="border-b border-line first:border-t"
+                        class="overflow-hidden rounded-xl border border-[#e3ece9] bg-[#f5f9f8] transition-colors duration-200 ease-out hover:border-[#d3e2dd] motion-reduce:transition-none"
                     >
                         <h3>
                             <button
                                 :id="`faq-boton-${pregunta.id}`"
                                 type="button"
-                                class="flex min-h-12 w-full cursor-pointer items-center justify-between gap-4 py-5 text-left font-heading text-base font-bold text-foreground transition-colors duration-200 ease-out hover:text-primary focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary focus-visible:outline-none motion-reduce:transition-none sm:text-lg"
+                                class="flex min-h-13 w-full cursor-pointer items-center justify-between gap-4 px-5 py-3.5 text-left font-heading text-base font-bold text-foreground transition-colors duration-200 ease-out hover:text-primary focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary focus-visible:outline-none motion-reduce:transition-none sm:text-lg"
                                 :aria-expanded="estaAbierta(pregunta.id)"
                                 :aria-controls="`faq-panel-${pregunta.id}`"
                                 @click="alternar(pregunta.id)"
                             >
                                 <span>{{ pregunta.pregunta }}</span>
-                                <Minus
-                                    v-if="estaAbierta(pregunta.id)"
-                                    class="size-5 shrink-0 text-foreground"
-                                    :stroke-width="1.75"
+                                <span
+                                    class="inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-[#e1f2ea] text-icon"
                                     aria-hidden="true"
-                                />
-                                <Plus
-                                    v-else
-                                    class="size-5 shrink-0 text-foreground"
-                                    :stroke-width="1.75"
-                                    aria-hidden="true"
-                                />
+                                >
+                                    <Minus
+                                        v-if="estaAbierta(pregunta.id)"
+                                        class="size-4"
+                                        :stroke-width="2"
+                                    />
+                                    <Plus
+                                        v-else
+                                        class="size-4"
+                                        :stroke-width="2"
+                                    />
+                                </span>
                             </button>
                         </h3>
                         <div
@@ -100,7 +103,7 @@ function alternar(id) {
                             :inert="!estaAbierta(pregunta.id)"
                         >
                             <div class="overflow-hidden">
-                                <p class="pb-5 text-muted">{{ pregunta.respuesta }}</p>
+                                <p class="px-5 pb-4 text-left text-pretty text-muted">{{ pregunta.respuesta }}</p>
                             </div>
                         </div>
                     </li>

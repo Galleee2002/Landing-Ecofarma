@@ -22,8 +22,16 @@ const tiendas = [
 <template>
     <section id="descarga" class="scroll-mt-24 bg-surface" aria-labelledby="descarga-titulo">
         <div class="mx-auto max-w-7xl px-5 pt-2 pb-12 sm:px-8 sm:pt-16 sm:pb-16 md:pt-20 md:pb-20">
-            <div class="mx-auto w-full max-w-5xl overflow-visible rounded-lg bg-primary">
-                <div class="grid items-center gap-6 px-5 py-6 sm:grid-cols-[minmax(0,18rem)_minmax(0,1fr)] sm:gap-6 sm:px-8 sm:py-8 md:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] md:gap-8 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] lg:gap-10 lg:px-10">
+            <div class="relative mx-auto w-full max-w-5xl overflow-visible rounded-lg bg-primary">
+                <div class="pointer-events-none absolute inset-0 overflow-hidden rounded-lg" aria-hidden="true">
+                    <img
+                        src="/ecofarma_trama_descarga_derecha.svg"
+                        alt=""
+                        class="absolute top-0 right-0 h-full w-32 select-none sm:w-44 md:w-52"
+                    >
+                </div>
+
+                <div class="relative z-10 grid items-center gap-6 px-5 py-8 sm:grid-cols-[minmax(0,17rem)_minmax(0,1fr)] sm:justify-center sm:gap-6 sm:px-8 sm:py-10 md:grid-cols-[minmax(0,19rem)_minmax(0,26rem)] md:gap-8 md:py-12 lg:grid-cols-[minmax(0,20.5rem)_minmax(0,27rem)] lg:gap-10 lg:px-10">
                     <div class="order-2 mx-auto w-full max-w-[16rem] sm:order-1 sm:mx-0 sm:max-w-none sm:-mt-24 sm:-mb-16 md:-mb-20">
                         <img
                             src="/landing/descarga-telefonos.png"
@@ -36,10 +44,10 @@ const tiendas = [
                     </div>
 
                     <div class="order-1 flex min-w-0 flex-col items-start gap-3 sm:order-2 sm:gap-4">
-                        <h2 id="descarga-titulo" class="font-heading text-[1.65rem] leading-tight text-surface sm:text-[1.85rem]">
+                        <h2 id="descarga-titulo" class="font-heading text-2xl leading-[1.15] font-extrabold tracking-tight text-balance text-surface sm:text-3xl md:text-[2.25rem]">
                             Descargá nuestra app
                         </h2>
-                        <p class="max-w-md text-pretty text-surface">
+                        <p class="max-w-md text-left text-sm leading-relaxed text-pretty text-surface/85 sm:text-base">
                             Doná, recibí y sé parte de una comunidad que le da una segunda vida a los medicamentos.
                         </p>
                         <div class="flex flex-row flex-wrap gap-3">

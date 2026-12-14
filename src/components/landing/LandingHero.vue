@@ -9,9 +9,9 @@ const hrefApp = urlApp('/');
     <section id="inicio" class="relative isolate scroll-mt-24 overflow-x-clip bg-background" aria-labelledby="hero-titulo">
         <div class="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-10 px-5 py-12 sm:px-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] md:gap-8 md:py-16 lg:gap-12 lg:py-20">
             <div class="flex max-w-xl flex-col items-start gap-5">
-                <h1 id="hero-titulo" class="text-3xl leading-tight text-foreground lg:text-[2.75rem]">
+                <h1 id="hero-titulo" class="font-heading text-3xl leading-[1.15] font-extrabold tracking-tight text-foreground lg:text-[2.75rem]">
                     Dale una segunda vida <span class="lg:block lg:whitespace-nowrap">a tus medicamentos.</span><br class="lg:hidden">
-                    <span class="text-icon">Más oportunidades <span class="block whitespace-nowrap">para las personas</span></span>
+                    <span class="text-icon">Más oportunidades <span class="block whitespace-nowrap">para las personas.</span></span>
                 </h1>
                 <p class="max-w-md text-base text-pretty text-muted sm:text-lg">
                     Conectamos a quienes tienen medicamentos disponibles con quienes los necesitan. Una forma simple y responsable de compartir, cuidar y generar un impacto positivo.
@@ -19,7 +19,7 @@ const hrefApp = urlApp('/');
                 <div class="mt-2 flex w-full flex-col items-start gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-6">
                     <a
                         :href="hrefApp"
-                        class="inline-flex min-h-12 w-full items-center justify-center rounded-md bg-primary px-6 font-semibold text-surface shadow-sm hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:w-auto"
+                        class="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-primary px-6 font-semibold text-surface shadow-sm hover:brightness-95 transition-[filter] duration-300 ease-[cubic-bezier(0.42,0,0.58,1)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary motion-reduce:transition-none sm:w-auto"
                     >
                         Descargar app
                     </a>

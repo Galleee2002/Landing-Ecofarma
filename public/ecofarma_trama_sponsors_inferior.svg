@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
+  <path
+    d="M0 54 C360 88 680 78 860 56 C1080 32 1280 28 1440 40 L1440 120 L0 120 Z"
+    fill="#f3fafc"
+  />
+  <path
+    d="M0 24 C280 34 540 62 760 58 C600 78 300 76 0 48 Z"
+    fill="#b4eed8"
+    fill-opacity="0.22"
+  />
+  <path
+    d="M0 18 C280 32 540 64 760 57 C1020 50 1260 64 1440 74 L1440 90 C1260 78 1020 56 760 59 C540 68 280 46 0 36 Z"
+    fill="#86cdb3"
+    fill-opacity="0.3"
+  />
+  <path
+    d="M0 44 C300 74 560 72 760 57 C1020 38 1240 20 1440 26 L1440 44 C1240 32 1020 42 760 59 C560 78 300 88 0 62 Z"
+    fill="#215b8d"
+    fill-opacity="0.18"
+  />
+  <path
+    d="M0 44 C300 74 560 72 760 57 C1020 38 1240 20 1440 26"
+    stroke="#215b8d"
+    stroke-opacity="0.35"
+    stroke-width="1.5"
+    fill="none"
+  />
+</svg>

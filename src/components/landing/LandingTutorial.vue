@@ -1,22 +1,32 @@
 <script setup>
 import { computed, ref } from 'vue';
-import BaseButton from '../ui/BaseButton.vue';
+
+const opcionesModo = [
+    { valor: 'donar', etiqueta: 'Donar' },
+    { valor: 'recibir', etiqueta: 'Recibir' },
+];
 
 const pasosDonar = [
     {
         titulo: 'Elegí el medicamento',
         texto: 'Buscalo en el vademécum y completá envase, lote y vencimiento.',
         imagen: '/landing/tutorial/donar-1.webp?v=4',
+        ancho: 690,
+        alto: 1462,
     },
     {
         titulo: 'Subí la foto del envase',
         texto: 'Agregá fotos nítidas para que quien lo solicita pueda revisarlo.',
         imagen: '/landing/tutorial/donar-2.webp?v=4',
+        ancho: 664,
+        alto: 1415,
     },
     {
         titulo: 'Publicá la donación',
         texto: 'Si coincide, queda disponible. Si no, pasa a revisión.',
         imagen: '/landing/tutorial/donar-3.webp?v=4',
+        ancho: 664,
+        alto: 1402,
     },
 ];
 
@@ -25,18 +35,26 @@ const pasosRecibir = [
         titulo: 'Mirá lo disponible',
         texto: 'Filtrá el catálogo y abrí la ficha antes de solicitarlo.',
         imagen: '/landing/tutorial/recibir-1.webp?v=4',
+        ancho: 873,
+        alto: 1877,
     },
     {
         titulo: 'Enviá la solicitud',
         texto: 'Indicá para quién es y, si hace falta, adjuntá la receta.',
         imagen: '/landing/tutorial/recibir-2.webp?v=4',
+        ancho: 785,
+        alto: 1637,
     },
     {
         titulo: 'Coordiná el encuentro',
         texto: 'Acordá la entrega por el chat y confirmala con tu código.',
         imagen: '/landing/tutorial/recibir-3.webp?v=4',
+        ancho: 817,
+        alto: 1619,
     },
 ];
+
+const fondosImagen = ['bg-[#e5f2eb]', 'bg-[#edf5f8]', 'bg-[#e5f2eb]'];
 
 const modo = ref('donar');
 
@@ -51,72 +69,70 @@ function elegirModo(valor) {
 
 <template>
     <section id="nuestra-app" class="scroll-mt-24 overflow-hidden bg-background" aria-labelledby="tutorial-titulo">
-        <div class="relative mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-14 md:py-16">
+        <div class="mx-auto max-w-7xl px-5 pt-4 pb-12 sm:px-8 sm:pt-6 sm:pb-16 md:pt-8 md:pb-20">
             <div class="mx-auto flex max-w-2xl flex-col items-center text-center">
-                <h2 id="tutorial-titulo" class="tutorial-copy font-heading text-xl text-balance text-foreground sm:text-2xl md:text-3xl">
+                <h2 id="tutorial-titulo" class="font-heading text-2xl leading-[1.15] font-extrabold tracking-tight text-balance text-foreground sm:text-3xl md:text-[2.25rem]">
                     Cómo funciona nuestra app
                 </h2>
-                <p class="tutorial-copy mt-2 max-w-xl text-sm text-pretty text-muted sm:text-base">
+                <p class="mt-3 max-w-xl text-center text-sm leading-relaxed text-pretty text-muted sm:mt-4 sm:text-base">
                     Doná o recibí medicamentos en 3 simples pasos.
                 </p>
 
                 <div
-                    class="mt-6 inline-flex items-center gap-2 sm:mt-8"
+                    class="mt-6 inline-flex items-center rounded-full bg-primary-soft/65 p-1 sm:mt-8"
                     role="group"
                     aria-label="Elegir recorrido"
                 >
-                    <BaseButton
-                        size="md"
-                        :variant="modo === 'donar' ? 'primary' : 'outline'"
-                        class="!min-h-11 !rounded-full !px-6"
-                        :aria-pressed="modo === 'donar'"
-                        @click="elegirModo('donar')"
+                    <button
+                        v-for="opcion in opcionesModo"
+                        :key="opcion.valor"
+                        type="button"
+                        class="min-h-10 cursor-pointer rounded-full px-6 py-2 font-sans text-base font-semibold transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none"
+                        :class="modo === opcion.valor ? 'bg-primary text-surface shadow-sm' : 'text-foreground/80 hover:text-foreground'"
+                        :aria-pressed="modo === opcion.valor"
+                        @click="elegirModo(opcion.valor)"
                     >
-                        Donar
-                    </BaseButton>
-                    <BaseButton
-                        size="md"
-                        :variant="modo === 'recibir' ? 'primary' : 'outline'"
-                        class="!min-h-11 !rounded-full !px-6"
-                        :aria-pressed="modo === 'recibir'"
-                        @click="elegirModo('recibir')"
-                    >
-                        Recibir
-                    </BaseButton>
+                        {{ opcion.etiqueta }}
+                    </button>
                 </div>
             </div>
 
-            <div class="relative mt-8 sm:mt-12">
+            <div class="mt-10 sm:mt-12">
                 <Transition name="tutorial-modo" mode="out-in">
                     <div :key="modo">
-                        <div class="grid w-full min-w-0 grid-cols-3 items-end gap-2 sm:gap-6 lg:gap-10">
-                            <div v-for="(paso, i) in pasos" :key="paso.imagen" class="min-w-0">
-                                <img
-                                    :src="paso.imagen"
-                                    :alt="'Paso ' + (i + 1) + ': ' + paso.titulo"
-                                    class="relative z-10 mx-auto aspect-[664/1402] h-auto w-full object-fill sm:max-w-52 md:max-w-60 lg:max-w-64"
-                                    width="664"
-                                    height="1402"
-                                    decoding="async"
-                                >
-                            </div>
-                        </div>
-
-                        <ol class="relative z-10 mt-1 grid w-full min-w-0 grid-cols-3 items-start gap-2 sm:gap-6 lg:gap-10">
+                        <ol class="grid grid-cols-1 gap-6 md:grid-cols-3 lg:gap-8">
                             <li
                                 v-for="(paso, i) in pasos"
                                 :key="paso.titulo"
-                                class="flex min-w-0 flex-col items-center text-center"
+                                class="flex flex-col rounded-2xl border border-line/80 bg-surface p-3.5 shadow-sm sm:p-4"
                             >
-                                <span class="paso-numero relative z-10 -mt-3 flex size-8 items-center justify-center rounded-full font-heading text-sm font-bold sm:-mt-4 sm:size-10 sm:text-base">
-                                    {{ i + 1 }}
-                                </span>
-                                <h3 class="tutorial-copy mt-3 font-heading text-sm text-balance text-foreground sm:text-base md:text-lg">
-                                    {{ paso.titulo }}
-                                </h3>
-                                <p class="tutorial-copy mx-auto mt-1 max-w-[11rem] text-xs text-pretty text-muted sm:max-w-[16rem] sm:text-sm">
-                                    {{ paso.texto }}
-                                </p>
+                                <div
+                                    class="flex items-center justify-center rounded-xl px-6 py-5 sm:py-6"
+                                    :class="fondosImagen[i]"
+                                >
+                                    <img
+                                        :src="paso.imagen"
+                                        :alt="'Paso ' + (i + 1) + ': ' + paso.titulo"
+                                        class="h-[19rem] w-auto object-contain sm:h-[21rem] md:h-[18rem] lg:h-[22rem]"
+                                        :width="paso.ancho"
+                                        :height="paso.alto"
+                                        decoding="async"
+                                    >
+                                </div>
+
+                                <div class="flex flex-1 flex-col items-start px-2 pt-4 pb-2 text-left">
+                                    <span
+                                        class="inline-flex size-7 items-center justify-center rounded-full bg-[#e1f2ea] font-heading text-xs font-bold text-icon"
+                                    >
+                                        <span class="sr-only">Paso </span>{{ i + 1 }}
+                                    </span>
+                                    <h3 class="mt-3 font-heading text-base font-bold text-balance text-foreground sm:text-lg">
+                                        {{ paso.titulo }}
+                                    </h3>
+                                    <p class="mt-1.5 text-left text-sm text-pretty text-muted">
+                                        {{ paso.texto }}
+                                    </p>
+                                </div>
                             </li>
                         </ol>
                     </div>
@@ -127,19 +143,9 @@ function elegirModo(valor) {
 </template>
 
 <style scoped>
-.tutorial-copy {
-    text-align: center;
-}
-
-.paso-numero {
-    background-color: color-mix(in srgb, var(--color-icon) 24%, white);
-    color: var(--color-icon);
-    box-shadow: 0 0 0 6px var(--color-background);
-}
-
 .tutorial-modo-enter-active,
 .tutorial-modo-leave-active {
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
 .tutorial-modo-enter-from,

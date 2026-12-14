@@ -5,7 +5,7 @@ import { urlApp } from '../../lib/appUrl';
 
 const enlaces = [
     { id: 'inicio', etiqueta: 'Inicio', href: '#inicio' },
-    { id: 'sponsor', etiqueta: 'Sponsor', href: '#sponsor' },
+    { id: 'sponsor', etiqueta: 'Sponsors', href: '#sponsor' },
     { id: 'nuestra-app', etiqueta: 'Nuestra App', href: '#nuestra-app' },
     { id: 'impacto', etiqueta: 'Impacto', href: '#impacto' },
     { id: 'faq', etiqueta: 'FAQ', href: '#faq' },
@@ -21,9 +21,9 @@ const ids = enlaces.map(function (enlace) {
 function clasesEnlace(enlace, movil) {
     const alto = movil ? 'min-h-11' : 'min-h-10';
     const clases = [
-        'inline-flex items-center rounded-md px-3 py-2 font-semibold text-surface',
+        'inline-flex items-center rounded-full px-4 py-2 font-semibold text-surface',
         alto,
-        'transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current motion-reduce:transition-none',
+        'transition-colors duration-300 ease-[cubic-bezier(0.42,0,0.58,1)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current motion-reduce:transition-none',
         'hover:bg-surface/15',
     ];
     if (seccionActiva.value === enlace.id) {
@@ -60,7 +60,7 @@ onUnmounted(function () {
 });
 
 const claseCta = computed(function () {
-    return 'inline-flex min-h-10 items-center justify-center rounded-md bg-surface px-4 font-semibold text-primary shadow-sm hover:brightness-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-surface';
+    return 'inline-flex min-h-10 items-center justify-center rounded-full bg-surface px-5 font-semibold text-primary shadow-sm hover:brightness-95 transition-[filter] duration-300 ease-[cubic-bezier(0.42,0,0.58,1)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-surface motion-reduce:transition-none';
 });
 </script>
 
@@ -72,6 +72,7 @@ const claseCta = computed(function () {
                 :key="enlace.id"
                 :href="enlace.href"
                 :class="clasesEnlace(enlace, false)"
+                :aria-current="seccionActiva === enlace.id ? 'location' : undefined"
             >
                 {{ enlace.etiqueta }}
             </a>
@@ -89,6 +90,7 @@ const claseCta = computed(function () {
                 :key="enlace.id"
                 :href="enlace.href"
                 :class="clasesEnlace(enlace, true)"
+                :aria-current="seccionActiva === enlace.id ? 'location' : undefined"
             >
                 {{ enlace.etiqueta }}
             </a>
