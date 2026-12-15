@@ -71,7 +71,7 @@ function elegirModo(valor) {
     <section id="nuestra-app" class="scroll-mt-24 overflow-hidden bg-background" aria-labelledby="tutorial-titulo">
         <div class="mx-auto max-w-7xl px-5 pt-4 pb-12 sm:px-8 sm:pt-6 sm:pb-16 md:pt-8 md:pb-20">
             <div class="mx-auto flex max-w-2xl flex-col items-center text-center">
-                <h2 id="tutorial-titulo" class="font-heading text-2xl leading-[1.15] font-extrabold tracking-tight text-balance text-foreground sm:text-3xl md:text-[2.25rem]">
+                <h2 id="tutorial-titulo" class="font-heading text-2xl leading-[1.15] font-black tracking-tight text-balance text-foreground sm:text-3xl md:text-[2.25rem]">
                     Cómo funciona nuestra app
                 </h2>
                 <p class="mt-3 max-w-xl text-center text-sm leading-relaxed text-pretty text-muted sm:mt-4 sm:text-base">

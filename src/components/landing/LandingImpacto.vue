@@ -40,7 +40,7 @@ const ejes = [
 
         <div class="relative mx-auto max-w-7xl px-5 py-14 text-left sm:px-8 md:py-20">
             <div class="max-w-3xl">
-                <h2 id="impacto-titulo" class="font-heading text-2xl leading-[1.15] font-extrabold tracking-tight text-balance text-surface sm:text-3xl md:text-[2.25rem]">
+                <h2 id="impacto-titulo" class="font-heading text-2xl leading-[1.15] font-black tracking-tight text-balance text-surface sm:text-3xl md:text-[2.25rem]">
                     Cada medicamento cuenta.<br class="hidden sm:block">
                     Cada acción transforma.
                 </h2>

@@ -51,7 +51,7 @@ function alternar(id) {
         <div class="mx-auto max-w-7xl px-5 py-14 sm:px-8 md:py-16 lg:py-20">
             <div class="grid gap-10 md:grid-cols-2 md:items-center md:gap-12 lg:gap-16">
                 <div class="relative max-w-lg">
-                    <h2 id="faq-titulo" class="font-heading text-2xl leading-[1.15] font-extrabold tracking-tight text-balance sm:text-3xl md:text-[2.25rem]">
+                    <h2 id="faq-titulo" class="font-heading text-2xl leading-[1.15] font-black tracking-tight text-balance sm:text-3xl md:text-[2.25rem]">
                         <span class="text-foreground">¿Tenés dudas?</span>
                         <span class="mt-1 block text-icon">Estamos para ayudarte.</span>
                     </h2>

@@ -44,7 +44,7 @@ const tiendas = [
                     </div>
 
                     <div class="order-1 flex min-w-0 flex-col items-start gap-3 sm:order-2 sm:gap-4">
-                        <h2 id="descarga-titulo" class="font-heading text-2xl leading-[1.15] font-extrabold tracking-tight text-balance text-surface sm:text-3xl md:text-[2.25rem]">
+                        <h2 id="descarga-titulo" class="font-heading text-2xl leading-[1.15] font-black tracking-tight text-balance text-surface sm:text-3xl md:text-[2.25rem]">
                             Descargá nuestra app
                         </h2>
                         <p class="max-w-md text-left text-sm leading-relaxed text-pretty text-surface/85 sm:text-base">
