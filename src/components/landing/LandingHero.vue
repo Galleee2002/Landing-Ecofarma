@@ -9,7 +9,7 @@ const hrefApp = urlApp('/');
     <section id="inicio" class="relative isolate scroll-mt-24 overflow-x-clip bg-background" aria-labelledby="hero-titulo">
         <div class="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-10 px-5 py-12 sm:px-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] md:gap-8 md:py-16 lg:gap-12 lg:py-20">
             <div class="flex max-w-xl flex-col items-start gap-5">
-                <h1 id="hero-titulo" class="font-heading text-3xl leading-[1.15] font-black tracking-tight text-foreground lg:text-[2.75rem]">
+                <h1 id="hero-titulo" class="font-heading text-3xl leading-[1.15] font-bold tracking-tight text-foreground lg:text-[2.75rem]">
                     Dale una segunda vida <span class="lg:block lg:whitespace-nowrap">a tus medicamentos.</span><br class="lg:hidden">
                     <span class="text-icon">Más oportunidades <span class="block whitespace-nowrap">para las personas.</span></span>
                 </h1>

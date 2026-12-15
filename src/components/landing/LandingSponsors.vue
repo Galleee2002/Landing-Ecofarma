@@ -10,7 +10,7 @@ const colaboradores = [
     <section id="sponsor" class="relative scroll-mt-24 overflow-hidden bg-surface" aria-labelledby="sponsor-titulo">
 
         <div class="relative mx-auto max-w-7xl px-5 py-14 text-center sm:px-8 lg:py-20">
-            <h2 id="sponsor-titulo" class="mx-auto max-w-2xl text-center font-heading text-2xl leading-[1.15] font-black tracking-tight text-balance text-foreground sm:text-3xl md:text-[2.25rem]">
+            <h2 id="sponsor-titulo" class="mx-auto max-w-2xl text-center font-heading text-2xl leading-[1.15] font-bold tracking-tight text-balance text-foreground sm:text-3xl md:text-[2.25rem]">
                 Quiénes nos acompañan
             </h2>
 
